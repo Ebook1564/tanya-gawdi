@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C2430"/>
+      <stop offset="100%" stop-color="#12161F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="150" cy="150" r="148" fill="url(#bgGrad)" stroke="#D8A868" stroke-width="4"/>
+  <circle cx="150" cy="150" r="136" fill="none" stroke="#D8A868" stroke-width="1" stroke-dasharray="4 2" opacity="0.4"/>
+  <text x="150" y="172" text-anchor="middle" fill="#D8A868" font-size="82" font-family="Georgia, serif" font-weight="bold">TG</text>
+</svg>

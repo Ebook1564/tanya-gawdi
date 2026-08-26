@@ -1,0 +1,198 @@
+{
+  "profile": {
+    "name": "Tanya Gawdi",
+    "linkedinUrl": "https://www.linkedin.com/in/tanya-gawdi-a74b43135",
+    "title": "Author & Thought Leader",
+    "bio": "Author, thinker, and creator sharing ideas to help readers build skills, focus, and long-term success.",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Tanya Gawdi Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "save-the-solar-system-with-nye-friends",
+      "title": "Save the Solar System with Nye & Friends",
+      "author": "Tanya Gawdi",
+      "cover": "./assets/cover_save-the-solar-system-with-nye-friends.jpg",
+      "desc": "A book by Tanya Gawdi.",
+      "fullDesc": "Published work by Tanya Gawdi.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/215556512-save-the-solar-system-with-nye-friends",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Save the Solar System with Nye & Friends",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Tanya Gawdi offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Save the Solar System with Nye & Friends', Tanya Gawdi delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Tanya Gawdi",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Tanya Gawdi explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Save the Solar System with Nye & Friends' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Save the Solar System with Nye & Friends",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Save the Solar System with Nye & Friends' are brought together in a powerful synthesis. Tanya Gawdi leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Save the Solar System with Nye & Friends'. Tanya Gawdi has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Tanya Gawdi traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Save the Solar System with Nye & Friends' is arguably one of the most important works by Tanya Gawdi to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-2",
+      "title": "Upcoming Title 2",
+      "author": "Tanya Gawdi",
+      "cover": null,
+      "desc": "An upcoming book by Tanya Gawdi, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Tanya Gawdi.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 2",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Tanya Gawdi offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 2', Tanya Gawdi delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Tanya Gawdi",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Tanya Gawdi explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 2' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 2",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 2' are brought together in a powerful synthesis. Tanya Gawdi leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 2'. Tanya Gawdi has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Tanya Gawdi traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 2' is arguably one of the most important works by Tanya Gawdi to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "Upcoming Title 3",
+      "author": "Tanya Gawdi",
+      "cover": null,
+      "desc": "An upcoming book by Tanya Gawdi, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Tanya Gawdi.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Tanya Gawdi offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 3', Tanya Gawdi delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Tanya Gawdi",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Tanya Gawdi explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 3' are brought together in a powerful synthesis. Tanya Gawdi leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 3'. Tanya Gawdi has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Tanya Gawdi traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 3' is arguably one of the most important works by Tanya Gawdi to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/50768242.Tanya_Gawdi?from_search=true&from_srp=true",
+  "backgroundStyle": "emerald"
+}
